@@ -4,7 +4,7 @@
 Nimbus AI is a full-stack, retrieval-augmented generation (RAG) application that enables employees to query organizational documents using natural language and receive grounded answers with verifiable source citations.
 
 The system integrates Google Drive, semantic search, FAISS vector indexing, Gemini, and an interactive React interface to simplify access to enterprise knowledge.
-
+## DemoVideoLink = https://drive.google.com/file/d/1YWMJzOdHzvL-koOr2lr1V6bFYG1B1ZDd/view?usp=sharing
 ## Features
 
 - Google Drive document ingestion using OAuth 2.0.
