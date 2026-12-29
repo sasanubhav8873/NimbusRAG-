@@ -1,0 +1,33 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Google Drive credentials
+credentials.json
+token.json
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated indexes and document data
+data/
+
+# Frontend dependencies and build
+node_modules/
+dist/
+dist-ssr/
+
+# System files
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
